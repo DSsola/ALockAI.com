@@ -6,12 +6,14 @@ const translations={
 Object.assign(translations.ko,{
  'hero.ad':'광고 보러가기 ▶','hall.disclaimer':'학교 프로젝트용 가상 설정이며 실제 수상 경력이 아닙니다.',
  'about.competitorsFictional':'※ 아래 기업 가치와 경쟁사 정보는 학교 프로젝트용 가상 설정입니다.',
- 'about.ownCopy':'AI 기반 디지털 보안 경험을 제안하는 프로젝트 기업입니다.','about.ownValuation':'8,100억 원','about.profileValuation':'8,100억 원','home.series':'시리즈 투자','home.tpo':'TPO 투자'
+ 'about.ownCopy':'AI 기반 디지털 보안 경험을 제안하는 프로젝트 기업입니다.','about.ownValuation':'8,100억 원','about.profileValuation':'8,100억 원','home.series':'시리즈 투자','home.tpo':'TPO 투자',
+ 'hall.award1':'AI 보안 혁신상','hall.award2':'차세대 사이버보안상','hall.award3':'디지털 신뢰 우수상','hall.award4':'최우수 AI 보호 기술상'
 });
 Object.assign(translations.en,{
  'hero.ad':'Watch our ad ▶','hall.disclaimer':'Fictional records created for a school project. These are not real awards.',
  'about.competitorsFictional':'※ Company valuations and competitor information below are fictional school-project settings.',
- 'about.ownCopy':'A project company proposing an AI-powered digital security experience.','about.ownValuation':'KRW 810B','about.profileValuation':'KRW 810B','home.series':'Series investment','home.tpo':'TPO investment'
+ 'about.ownCopy':'A project company proposing an AI-powered digital security experience.','about.ownValuation':'KRW 810B','about.profileValuation':'KRW 810B','home.series':'Series investment','home.tpo':'TPO investment',
+ 'hall.award1':'AI Security Innovation Award','hall.award2':'Next Generation Cybersecurity Award','hall.award3':'Digital Trust Excellence Award','hall.award4':'Best AI Protection Technology'
 });
 const heroScenes=[
  {ko:['뚫어봐, 할 수 있으면.','Try to break through. If you can.','인터넷을 사용하는 모든 사람을 위해,<br>더 안전하고 스마트한 디지털 세상을 만듭니다.'],en:['Try to break through. If you can.','뚫어봐, 할 수 있으면.','For everyone connected to the internet,<br>we are building a safer, smarter digital world.'],image:"assets/images/hero-trust.svg",position:"center"},
